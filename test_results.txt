@@ -1,0 +1,12 @@
+test_correct_key_returns_json (test_api.ApiTests.test_correct_key_returns_json) ... ok
+test_missing_key_returns_401 (test_api.ApiTests.test_missing_key_returns_401) ... ok
+test_unknown_hash_returns_404 (test_api.ApiTests.test_unknown_hash_returns_404) ... ok
+test_wrong_key_returns_401 (test_api.ApiTests.test_wrong_key_returns_401) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.518s
+
+OK
+HTTP-статус ответа: 200
+HTTP-статус ответа: 404
+HTTP-статус ответа: 401

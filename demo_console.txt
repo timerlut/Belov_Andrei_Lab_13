@@ -1,0 +1,27 @@
+Режим: локальный mock-сервер (учебные данные)
+HTTP-статус ответа: 200
+{
+  "data": {
+    "type": "file",
+    "id": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attributes": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "last_analysis_stats": {
+        "harmless": 60,
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 10,
+        "timeout": 1,
+        "confirmed-timeout": 0,
+        "failure": 0,
+        "type-unsupported": 0
+      }
+    }
+  },
+  "meta": {
+    "mode": "mock",
+    "description": "Synthetic response; not real scan data"
+  }
+}
+JSON сохранен: response.json
